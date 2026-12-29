@@ -1,0 +1,29 @@
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Patient data and datasets
+*.csv
+*.xlsx
+*.parquet
+
+# Batch processing data
+iSLEEP_BATCH_*/
+OSA_RESULTS_BATCH_*/
+OSA_COMBINED_RESULTS/
+OUTPUT_COMBINED/
+
+# Generated files
+*.log
+"@ | Set-Content .gitignore
+
+# Allow only OSA combined results
+!OSA_COMBINED_RESULTS/
+!OSA_COMBINED_RESULTS/**
+
+# Exclude specific combined result files
+OSA_COMBINED_RESULTS/combine_log.txt
+OSA_COMBINED_RESULTS/combined_model_summary.csv
