@@ -1,0 +1,11 @@
+Signal ID,FlowD\flow,,,
+Start Time,2019-03-26 22:22:30,,,
+Unit,s,,,
+Signal Type,Impuls,,,
+,,,,
+,,,,
+,,,,
+Time start,Time end,Value,Event name,Sleep stage
+2019-03-26 22:47:51.126000,2019-03-26 22:48:26.080000,35,RERA,N3
+2019-03-27 01:45:05.515000,2019-03-27 01:45:15.696000,10,RERA,REM
+2019-03-27 02:10:14.889000,2019-03-27 02:10:25.576000,11,Obstructive Apnea,N2

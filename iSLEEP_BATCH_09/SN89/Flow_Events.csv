@@ -1,0 +1,10 @@
+Signal ID,FlowD\flow,,,
+Start Time,2020-11-28 21:44:00,,,
+Unit,s,,,
+Signal Type,Impuls,,,
+,,,,
+,,,,
+,,,,
+Time start,Time end,Value,Event name,Sleep stage
+2020-11-29 02:48:09.333000,2020-11-29 02:48:31.663000,22,Hypopnea,N2
+2020-11-29 02:48:41.369000,2020-11-29 02:49:04.310000,23,Hypopnea,N2

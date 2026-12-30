@@ -23,7 +23,3 @@ OUTPUT_COMBINED/
 # Allow only OSA combined results
 !OSA_COMBINED_RESULTS/
 !OSA_COMBINED_RESULTS/**
-
-# Exclude specific combined result files
-OSA_COMBINED_RESULTS/combine_log.txt
-OSA_COMBINED_RESULTS/combined_model_summary.csv
